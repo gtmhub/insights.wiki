@@ -5,4 +5,7 @@
 ![Closed Epics](https://i.imgur.com/4LBdi1c.png)
 
 * **[Epics in progress](https://github.com/gtmhub/insights/tree/master/jira/epics_in_progress)** Number of epics that are currently in progress.
+
+![Epics in progress](https://i.imgur.com/EShTsjb.png)
+
 * **[Open epics](https://github.com/gtmhub/insights/tree/master/jira/epics_in_progress)** Nuber of epics that are currently open (not done or in progress).
