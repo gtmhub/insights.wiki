@@ -4,4 +4,4 @@
 
 ### CRM
 
-* HubSpot CRM
+* [HubSpot CRM](https://github.com/gtmhub/insights/wiki/HubSpot-CRM)
