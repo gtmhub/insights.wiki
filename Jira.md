@@ -1,1 +1,1 @@
-* Closed epics
+* [Closed epics](https://github.com/gtmhub/insights/tree/master/jira/closed_epics)
