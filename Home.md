@@ -1,4 +1,4 @@
 ## Billing systems
 
-* Chargebee
+* [Chargebee](https://github.com/gtmhub/insights/wiki/Chargebee)
 
