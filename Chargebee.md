@@ -1,3 +1,5 @@
+### MRR
+
 * **[Total MRR](https://github.com/gtmhub/insights/tree/master/chargebee/total_mrr)**
 
 ![Total MRR](https://i.imgur.com/X2RHS3N.png)
