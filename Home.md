@@ -1,6 +1,6 @@
 ### Productivity
 
-* Jira
+* [Jira](https://github.com/gtmhub/insights/wiki/Jira)
 
 ### Billing systems
 
