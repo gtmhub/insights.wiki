@@ -1,2 +1,2 @@
 * **[Closed epics](https://github.com/gtmhub/insights/tree/master/jira/closed_epics)** Number of closed epics in a given time period and optionally in given projects. Requires _date_range_ filter and can use _jira_project_ filter.
-* Epics in progress Number of epics that are currently in progress. Requires _date_range_ filter.
+* **[Epics in progress](https://github.com/gtmhub/insights/tree/master/jira/epics_in_progress)** Number of epics that are currently in progress. Requires _date_range_ filter.
