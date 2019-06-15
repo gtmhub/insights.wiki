@@ -11,3 +11,7 @@
 * **[Open epics](https://github.com/gtmhub/insights/tree/master/jira/epics_in_progress)** Nuber of epics that are currently open (not done or in progress).
 
 ![Open epics](https://i.imgur.com/yBTIqS4.png)
+
+### Story points
+
+* **Story points in progress**
