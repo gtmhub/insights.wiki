@@ -1,6 +1,6 @@
 ## 😎 End-users
 
-### How to use insights?
+### ⚡️ [How to use insights?](https://github.com/gtmhub/insights/wiki/How-to-use-insights%3F)
 
 ### 👓 [Insights Gallery](https://github.com/gtmhub/insights/wiki/Insights-Gallery)
 Ready to use insights for various business systems.
