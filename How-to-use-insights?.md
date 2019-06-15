@@ -11,4 +11,7 @@ _The end result: Once we are done we'll be able to use Closed Epics as a dynamic
 
 Step by step guide:
 
-* Go to [Insights Gallery](https://github.com/gtmhub/insights/wiki/Insights-Gallery) and then to [Jira](https://github.com/gtmhub/insights/wiki/Jira) under productivity
+* Go to [Insights Gallery](https://github.com/gtmhub/insights/wiki/Insights-Gallery)
+* Click on [Jira](https://github.com/gtmhub/insights/wiki/Jira) under Productivity
+* Click on [Closed Epics](https://github.com/gtmhub/insights/tree/master/jira/closed_epics) under Epics
+* Open a new browser tab and log in to your [Gtmhub](https://gtmhub.com/) account
