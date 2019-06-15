@@ -8,3 +8,4 @@
       * [HubSpot CRM](https://github.com/gtmhub/insights/wiki/HubSpot-CRM)
    * Social
       * [Twitter](https://github.com/gtmhub/insights/wiki/Twitter)
+* **[How to contribute an insight?](https://github.com/gtmhub/insights/wiki/How-to-contribute-an-insight%3F)**
