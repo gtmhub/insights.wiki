@@ -9,3 +9,6 @@ You can follow this procedure to automate any OKR and build any kind of insight.
 ![Closed epics](https://i.imgur.com/Y18VdqL.png)
 _The end result: Once we are done we'll be able to use Closed Epics as a dynamic key result_
 
+Step by step guide:
+
+* Go to [Insights Gallery](https://github.com/gtmhub/insights/wiki/Insights-Gallery) and then to [Jira](https://github.com/gtmhub/insights/wiki/Jira) under productivity
