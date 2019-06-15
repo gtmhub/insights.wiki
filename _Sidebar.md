@@ -1,4 +1,4 @@
-* **Insights**
+* **Insights Gallery**
    * Productivity
       * [Jira](https://github.com/gtmhub/insights/wiki/Jira)
    * Billing
