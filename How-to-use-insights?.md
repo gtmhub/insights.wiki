@@ -15,3 +15,5 @@ Step by step guide:
 2. Click on [Jira](https://github.com/gtmhub/insights/wiki/Jira) under Productivity
 3. Click on [Closed Epics](https://github.com/gtmhub/insights/tree/master/jira/closed_epics) under Epics
 4. Open a new browser tab and log in to your [Gtmhub](https://gtmhub.com/) account
+5. Navigate to Insights > Insights
+6. Click on the **Build an insight**
