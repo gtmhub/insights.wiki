@@ -1,4 +1,5 @@
 * **[Home](https://github.com/gtmhub/insights/wiki)**
+* **[How to use insights?](https://github.com/gtmhub/insights/wiki/How-to-use-insights%3F)**
 * **[Insights Gallery](https://github.com/gtmhub/insights/wiki/Insights-Gallery)**
    * Productivity
       * [Jira](https://github.com/gtmhub/insights/wiki/Jira)
