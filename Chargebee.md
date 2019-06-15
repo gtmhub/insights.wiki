@@ -6,7 +6,7 @@
 
 ### Customers
 
-* **Paying customers**
+* **[Paying customers](https://github.com/gtmhub/insights/tree/master/chargebee/paying_customers)** The total number of paying customers.
 
 * **[New paying customers](https://github.com/gtmhub/insights/tree/master/chargebee/new_paying_customers)** The number of new paying customers added during a given time period. Requires _date_range_ filter.
 
