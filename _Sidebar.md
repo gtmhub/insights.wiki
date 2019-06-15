@@ -1,5 +1,5 @@
 * **[Home](https://github.com/gtmhub/insights/wiki)**
-* **Insights Gallery**
+* **[Insights Gallery](https://github.com/gtmhub/insights/wiki/Insights-Gallery)**
    * Productivity
       * [Jira](https://github.com/gtmhub/insights/wiki/Jira)
    * Billing
