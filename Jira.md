@@ -14,6 +14,11 @@
 
 ### Story points
 
+**What are story points?**
+> [Story points](https://confluence.atlassian.com/jirasoftwareserver073/estimate-in-story-points-861254346.html) are a commonly used measure for estimating the size of an issue in scrum teams. During a typical planning session, a trivial bug fix might be estimated as a 1 or 2, and a larger feature might be anything up to a 12. Note that the scale of points does vary between scrum teams. Some use 1-12, others 1-5. The key is to use the same scale so that your velocity is consistently calculated.
+
+> If issues are estimated larger than this, they might need to broken into smaller stories or subtasks.
+
 * **[Story points in progress](https://github.com/gtmhub/insights/tree/master/jira/story_points_in_progress)** Shows the sum of story points of all items that are currently in progress. Supports filters for Jira project _jira_project_ and Jira user _jira_user_.
 
 ![Story points in progress](https://i.imgur.com/YsafD2E.png)
