@@ -14,4 +14,4 @@
 
 ### Story points
 
-* **Story points in progress**
+* **[Story points in progress](https://github.com/gtmhub/insights/tree/master/jira/story_points_in_progress)** Shows the sum of story points of all items that are currently in progress. Supports filters for Jira project _jira_project_ and Jira user _jira_user_.
