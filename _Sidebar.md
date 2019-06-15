@@ -1,5 +1,9 @@
-* Insights Gallery
+* [Insights Gallery](https://github.com/gtmhub/insights/wiki/Insights-Gallery)
    * Productivity
-      * Jira
+      * [Jira](https://github.com/gtmhub/insights/wiki/Jira)
+   * Billing
+      * [Chargebee](https://github.com/gtmhub/insights/wiki/Chargebee)
    * CRM
-      * HubSpot CRM
+      * [HubSpot CRM](https://github.com/gtmhub/insights/wiki/HubSpot-CRM)
+   * Social
+      * [Twitter](https://github.com/gtmhub/insights/wiki/Twitter)
